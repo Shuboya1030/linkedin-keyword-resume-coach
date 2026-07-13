@@ -185,6 +185,7 @@ Scan AI PM and applied AI product roles, then translate research experience into
 ## Additional Resources
 
 - `references/workflow.md` — detailed workflow and market-scan logic
+- `references/resume-rewrite.md` — how to turn market keywords into truthful resume bullets
 - `examples/report-template.md` — recommended output format
 - `scripts/linkedin_keyword_scan.py` — configurable LinkedIn job scan script
 

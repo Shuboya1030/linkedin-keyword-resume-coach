@@ -31,6 +31,7 @@ The workflow can produce:
 - tools / technologies
 - resume keyword gaps
 - suggested rewrite direction
+- before / after resume bullet suggestions based on real experience
 
 ## Repository structure
 

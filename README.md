@@ -4,6 +4,8 @@ A Claude Code skill for optimizing resumes with current LinkedIn job-market keyw
 
 This skill helps users stop guessing what to put on a resume. Instead, it scans recent LinkedIn job postings for a target industry + role combination, extracts recurring hard skills, soft skills, tools, and domain keywords, then turns the market signal into resume guidance.
 
+The workflow is based on repeated resume coaching projects and now covers the full path: market scan, story extraction, gap analysis, resume rewrite, and final resume assembly.
+
 ## Core idea
 
 A resume is not just a self-introduction. It is a matching document.
